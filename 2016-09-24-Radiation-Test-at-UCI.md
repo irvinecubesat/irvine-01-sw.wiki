@@ -66,7 +66,7 @@ $ scp ~avionics/scripts/monitor.sh /data/scripts
    * Board is accessible via Ethernet or Serial connection
 
 Intrepid monitoring logs are located in /data/monitor on the intrepid.  Each log is time stamped with the start date/time.
-Beacon monitoring logs are located in ~avionics/logs/beaconMonitor.log.  These logs will be archived after the test for analysis.
+Beacon monitoring logs are located in ~avionics/logs/beaconMonitor.log on CubeSat Gateway.  These logs will be archived after the test for analysis.
 
 ### Test Scripts
 The following test scripts are used for monitoring the system during the test.
