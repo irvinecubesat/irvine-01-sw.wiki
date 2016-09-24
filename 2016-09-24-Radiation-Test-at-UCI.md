@@ -10,13 +10,16 @@ After the exposure, the radiation source is deactivated, and the cell is opened 
 * Umbilical Board with Power, ethernet, usb
 * R118 resistor shorted for 68 min Watchdog Timer duration
 * Dell Pentium 4 Tower PC
-
 ### Cable connections
 * Connect ethernet cable from PC (lower, ethernet interface card) to Umbilical Board 
 * Connect ethernet cable from PC (upper, built-in ethernet port) to internet for remote monitoring.
 * Connect serial cable from BC to Umbilical Board
 * Connect power adapter to Umbilical Board
 * Connect Umbilical cables to Intrepid Board
+
+## Software
+Software on the board is version 00.00.04 of irvine-01 sw and cfg.
+Gateway PC is running Ubuntu 14.04.5
 
 ## Test Preparation
 On the gateway, /home/avionics/scripts has two scripts:
