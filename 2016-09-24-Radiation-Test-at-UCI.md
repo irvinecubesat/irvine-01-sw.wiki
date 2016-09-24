@@ -20,7 +20,11 @@ After the exposure, the radiation source is deactivated, and the cell is opened 
 
 ## Test Preparation
 On the gateway, /home/avionics/scripts has two scripts:
-* `monitor.sh` - copy to the Intrepid Board /data/scripts directory.
+* `monitor.sh` - copy to the Intrepid Board /data/scripts directory. 
+```
+$ ssh root@192.168.0.100 mkdir -p /data/scripts
+$ scp ~avionics/scripts/monitor.sh /data/scripts
+```
 * `monitorBeacon.sh` - run this during the test on the host pc to receive beacon packets.
 
 ## Software Test Procedure
