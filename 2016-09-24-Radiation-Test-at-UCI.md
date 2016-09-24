@@ -12,10 +12,12 @@ After the exposure, the radiation source is deactivated, and the cell is opened 
 * Dell Pentium 4 Tower PC
 ### Cable connections
 * Connect ethernet cable from PC (lower, ethernet interface card) to Umbilical Board 
-* Connect ethernet cable from PC (upper, built-in ethernet port) to internet for remote monitoring.
-* Connect serial cable from BC to Umbilical Board
+* ~~Connect ethernet cable from PC (upper, built-in ethernet port) to internet for remote monitoring.~~
+* ~~Connect serial cable from BC to Umbilical Board~~
 * Connect power adapter to Umbilical Board
 * Connect Umbilical cables to Intrepid Board
+
+No internet connection was available at the UCI testing site and serial connection was deemed unnecessary during the test as the ethernet connection was sufficient.
 
 ## Software
 Software on the board is version 00.00.04 of irvine-01 sw and cfg.
@@ -54,11 +56,6 @@ $ scp ~avionics/scripts/monitor.sh /data/scripts
   ``` 
   ~avionics/scripts/beaconMonitor.sh
   ```
-
-If needed, the serial console may be used in step 2 above:
-```
-sudo minicom
-```
 
 ### Test Execution
 1. Expose the Avionics stack for 30 minutes to 662 keV gamma rays from a Cesium source
