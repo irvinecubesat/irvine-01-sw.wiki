@@ -118,7 +118,7 @@ Critical Process Events:
 ```
 #### beaconMonitor.sh
 beaconMonitor.sh runs on the CubeSat Gateway PC and listens for the message produced by the irvine-01 [beacon
-process](https://github.com/irvinecubesat/irvine-01-sw/tree/master/beacon) running on Irvine-01 CubeSat.  beacon sends out the message "Irvine-01" every 17 seconds.
+process](https://github.com/irvinecubesat/irvine-01-sw/tree/master/beacon) running on Irvine-01 CubeSat.  beacon sends out the message "IRVINE-01" every 17 seconds.
 
 Sample Output:
 ```
