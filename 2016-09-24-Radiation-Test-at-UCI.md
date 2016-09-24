@@ -1,16 +1,16 @@
-# Test Procedure
-## Overview
+
+# Overview
 We expose the Avionics stack for 30 minutes to 662 keV gamma rays from a Cesium source, preferably while remotely monitoring latch-up status via cable-connected PC outside the test cell.
 
 After the exposure, the radiation source is deactivated, and the cell is opened to inspect the Avionics, verifying latch-up status.  Then we wait until the watchdog timer resets the board, which can be seen from the PC.  If an hour and 8 minutes pass, for example, and no reset occurs, test failed. If a human has to physically/manually resets the board, test failed (because you cannot do that from orbit).  If the board avoids latch-up or resets itself afterwards, test passed!
 
-## Hardware Configuration
+# Hardware Configuration
 * Tyvak Intrepid Board
 * UHF Board
 * Umbilical Board with Power, ethernet, usb
 * R118 resistor shorted for 68 min Watchdog Timer duration
 * Dell Pentium 4 Tower PC
-### Cable connections
+## Cable connections
 * Connect ethernet cable from PC (lower, ethernet interface card) to Umbilical Board 
 * ~~Connect ethernet cable from PC (upper, built-in ethernet port) to internet for remote monitoring.~~
 * ~~Connect serial cable from BC to Umbilical Board~~
@@ -19,11 +19,11 @@ After the exposure, the radiation source is deactivated, and the cell is opened 
 
 No internet connection was available at the UCI testing site and serial connection was deemed unnecessary during the test as the ethernet connection was sufficient.
 
-## Software
+# Software
 Software on the board is version 00.00.04 of irvine-01 sw and cfg.
 Gateway PC is running Ubuntu 14.04.5
 
-## Test Preparation
+# Test Preparation
 On the gateway, /home/avionics/scripts has two scripts:
 * `monitor.sh` - copy to the Intrepid Board /data/scripts directory. 
 ```
@@ -32,8 +32,8 @@ $ scp ~avionics/scripts/monitor.sh /data/scripts
 ```
 * `beaconMonitor.sh` - run this during the test on the host pc to receive beacon packets.
 
-## Software Test Procedure
-### Prior to starting the test
+# Test Procedure
+## Prior to starting the test
 1. Create two terminal windows for monitoring
 2. In *Terminal Window #1*, ssh to 192.168.0.100:
   ```
@@ -57,7 +57,7 @@ $ scp ~avionics/scripts/monitor.sh /data/scripts
   ~avionics/scripts/beaconMonitor.sh
   ```
 
-### Test Execution
+## Test Execution
 1. Expose the Avionics stack for 30 minutes to 662 keV gamma rays from a Cesium source
 2. Wait 68 min for watchdog reset
 3. After the test stop the monitor.sh program using `control-c` in Terminal Window #1
@@ -68,9 +68,9 @@ $ scp ~avionics/scripts/monitor.sh /data/scripts
 Intrepid monitoring logs are located in /data/monitor on the intrepid.  Each log is time stamped with the start date/time.
 Beacon monitoring logs are located in ~avionics/logs/beaconMonitor.log on CubeSat Gateway.  These logs will be archived after the test for analysis.
 
-### Test Scripts
+# Test Scripts
 The following test scripts are used for monitoring the system during the test.
-#### monitor.sh
+## monitor.sh
 monitor.sh is executed on the Intrepid board and prints out information about the board every 30 seconds by default.  If a different monitoring interval is desired, you can set the interval in seconds using the first argument to the script.  Logging is written to the /data/monitor directory with a timestamp in the file name.
 
 Example output from monitor.sh:
@@ -116,12 +116,12 @@ Critical Process Events:
 # Test end: Sat Sep 24 07:06:27 UTC 2016
 ####
 ```
-#### beaconMonitor.sh
-beaconMonitor.sh runs on the CubeSat Gateway PC and listens for the message produced by the irvine-01 [beacon
-process](https://github.com/irvinecubesat/irvine-01-sw/tree/master/beacon) running on the Intrepid board.  beacon sends out the message "IRVINE-01" every 17 seconds.
+## beaconMonitor.sh
+  beaconMonitor.sh runs on the CubeSat Gateway PC and listens for the message produced by the irvine-01   
+ [beacon process](https://github.com/irvinecubesat/irvine-01-sw/tree/master/beacon) running on the Intrepid board.  beacon sends out the message "IRVINE-01" every 17 seconds.
 
-Sample Output:
-```
+  Sample Output:
+  ```
 avionics@cubesatgateway:~/scripts$ ./beaconMonitor.sh 
 tcpdump: verbose output suppressed, use -v or -vv for full protocol decode
 listening on eth1, link-type EN10MB (Ethernet), capture size 65535 bytes
