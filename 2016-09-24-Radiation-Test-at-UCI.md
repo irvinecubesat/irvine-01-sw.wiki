@@ -65,7 +65,8 @@ $ scp ~avionics/scripts/monitor.sh /data/scripts
    * Hardware WatchDog resets the board during the test
    * Board is accessible via Ethernet or Serial connection
 
-Monitoring logs are located in /data/monitor.  Each log is time stamped with the start date/time.
+Intrepid monitoring logs are located in /data/monitor on the intrepid.  Each log is time stamped with the start date/time.
+Beacon monitoring logs are located in ~avionics/logs/beaconMonitor.log.  These logs will be archived after the test for analysis.
 
 ### Test Scripts
 The following test scripts are used for monitoring the system during the test.
