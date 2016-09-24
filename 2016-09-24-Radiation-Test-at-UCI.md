@@ -46,7 +46,7 @@ $ scp ~avionics/scripts/monitor.sh /data/scripts
   ```
   $ /data/scripts/monitor.sh
   ```
-5. In *Terminal Window #2*, launch monitorBeacon.sh to monitor beacon packets received by the
+5. In *Terminal Window #2*, launch beaconMonitor.sh to monitor beacon packets received by the
    gateway computer
   ``` 
   ~avionics/scripts/beaconMonitor.sh
@@ -66,3 +66,59 @@ sudo minicom
    * Board is accessible via Ethernet or Serial connection
 
 Monitoring logs are located in /data/monitor.  Each log is time stamped with the start date/time.
+
+### Sample Output
+#### monitor.sh
+```
+# ./monitor.sh 
+####
+# Test Start:  Sat Sep 24 07:06:19 UTC 2016 (monitor interval 30)
+# Logging every 30 seconds to /data/monitor/monitor_20160924_070618.log
+####
+daughter_aTmpSensor  temp:       24.500000 C
+daughter_bTmpSensor  temp:       24.750000 C
+threeV_plTmpSensor   temp:       24.250000 C
+rf_ampTmpSensor      temp:      -273.000000 C
+atmelPwrSensor       volt:        4.023987 V
+atmelPwrSensor       current:     0.025574 A
+threeVPwrSensor      volt:        3.299988 V
+threeVPwrSensor      current:     0.018127 A
+threeV_plPwrSensor   volt:        3.275986 V
+threeV_plPwrSensor   current:     0.003189 A
+fiveV_plPwrSensor    volt:        0.007996 V
+fiveV_plPwrSensor    current:    -0.002701 A
+daughter_aPwrSensor  volt:        0.003998 V
+daughter_aPwrSensor  current:    -0.000885 A
+daughter_bPwrSensor  volt:        0.007996 V
+daughter_bPwrSensor  current:    -0.003601 A
+fuelGaugeOne         volt:        4.040588 V
+fuelGaugeOne         current:     0.000000 A
+fuelGaugeOne         currentAccum:    0.000000 A
+fuelGaugeTwo         volt:        0.000000 V
+fuelGaugeTwo         current:     0.000000 A
+fuelGaugeTwo         currentAccum:    0.000000 A
+processes=8635
+procs_running=3
+procs_blocked=0
+memFree=101972
+LDC: 117
+Critical Process Events:
+50002|3|1970-01-01 01:15:54|beacon 1|1
+50002|3|1970-01-01 01:16:54|beacon 2|1
+50002|3|1970-01-01 16:19:24|beacon 3|1
+####
+^C####
+# Test end: Sat Sep 24 07:06:27 UTC 2016
+####
+```
+#### beaconMonitor.sh
+```
+avionics@cubesatgateway:~/scripts$ ./beaconMonitor.sh 
+tcpdump: verbose output suppressed, use -v or -vv for full protocol decode
+listening on eth1, link-type EN10MB (Ethernet), capture size 65535 bytes
+07:14:46.702364 IP 192.168.0.100.50000 > 192.168.0.1.50000: UDP, length 10
+	0x0000:  4500 0026 0000 4000 4011 b911 c0a8 0064  E..&..@.@......d
+	0x0010:  c0a8 0001 c350 c350 0012 e526 0149 5256  .....P.P...&.IRV
+	0x0020:  494e 452d 3031 0000 0000 0000 0000       INE-01........
+```
+
