@@ -25,7 +25,7 @@ On the gateway, /home/avionics/scripts has two scripts:
 $ ssh root@192.168.0.100 mkdir -p /data/scripts
 $ scp ~avionics/scripts/monitor.sh /data/scripts
 ```
-* `monitorBeacon.sh` - run this during the test on the host pc to receive beacon packets.
+* `beaconMonitor.sh` - run this during the test on the host pc to receive beacon packets.
 
 ## Software Test Procedure
 ### Prior to starting the test
@@ -49,7 +49,7 @@ $ scp ~avionics/scripts/monitor.sh /data/scripts
 5. In *Terminal Window #2*, launch monitorBeacon.sh to monitor beacon packets received by the
    gateway computer
   ``` 
-  ~avionics/scripts/monitorBeacon.sh
+  ~avionics/scripts/beaconMonitor.sh
   ```
 
 If needed, the serial console may be used in step 2 above:
