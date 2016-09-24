@@ -26,7 +26,7 @@ On the gateway, /home/avionics/scripts has two scripts:
 ## Software Test Procedure
 ### Prior to starting the test
 1. Create two terminal windows for monitoring
-2. In terminal window #1, ssh to 192.168.0.100:
+2. In *Terminal Window #1*, ssh to 192.168.0.100:
 ```
 $ ssh root@192.168.0.100
 ```
@@ -38,15 +38,17 @@ Example:
 ```
 $ date -s 201609240706
 ```
+4.  Run the monitor.sh script
+```
 $ monitor.sh
 ```
-5. In terminal window #2, launch monitorBeacon.sh to monitor beacon packets received by the
+5. In *Terminal Window #2*, launch monitorBeacon.sh to monitor beacon packets received by the
    gateway computer
 ``` 
 ~avionics/scripts/monitorBeacon.sh
 ```
 
-If needed, the serial console may be used in step 2:
+If needed, the serial console may be used in step 2 above:
 ```
 sudo minicom
 ```
