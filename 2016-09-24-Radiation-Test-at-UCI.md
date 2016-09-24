@@ -40,7 +40,7 @@ $ date -s 201609240706
 ```
 4.  Run the monitor.sh script
 ```
-$ monitor.sh
+$ /data/scripts/monitor.sh
 ```
 5. In *Terminal Window #2*, launch monitorBeacon.sh to monitor beacon packets received by the
    gateway computer
