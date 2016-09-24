@@ -64,3 +64,5 @@ sudo minicom
 4. Record test results:
    * Hardware WatchDog resets the board during the test
    * Board is accessible via Ethernet or Serial connection
+
+Monitoring logs are located in /data/monitor.  Each log is time stamped with the start date/time.
