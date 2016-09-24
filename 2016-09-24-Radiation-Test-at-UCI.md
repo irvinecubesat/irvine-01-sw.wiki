@@ -70,8 +70,12 @@ sudo minicom
 
 Monitoring logs are located in /data/monitor.  Each log is time stamped with the start date/time.
 
-### Sample Output
+### Test Scripts
+The following test scripts are used for monitoring the system during the test.
 #### monitor.sh
+monitor.sh is executed on the Intrepid board and prints out information about the board every 30 seconds by default.  If a different monitoring interval is desired, you can set the interval in seconds using the first argument to the script.  Logging is written to the /data/monitor directory with a timestamp in the file name.
+
+Example output from monitor.sh:
 ```
 # ./monitor.sh 
 ####
@@ -115,6 +119,10 @@ Critical Process Events:
 ####
 ```
 #### beaconMonitor.sh
+beaconMonitor.sh runs on the CubeSat Gateway PC and listens for the message produced by the irvine-01 [beacon
+process](https://github.com/irvinecubesat/irvine-01-sw/tree/master/beacon) running on Irvine-01 CubeSat.  beacon sends out the message "Irvine-01" every 17 seconds.
+
+Sample Output:
 ```
 avionics@cubesatgateway:~/scripts$ ./beaconMonitor.sh 
 tcpdump: verbose output suppressed, use -v or -vv for full protocol decode
