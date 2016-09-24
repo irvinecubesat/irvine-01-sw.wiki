@@ -31,26 +31,26 @@ $ scp ~avionics/scripts/monitor.sh /data/scripts
 ### Prior to starting the test
 1. Create two terminal windows for monitoring
 2. In *Terminal Window #1*, ssh to 192.168.0.100:
-```
-$ ssh root@192.168.0.100
-```
+  ```
+  $ ssh root@192.168.0.100
+  ```
 3. Set the current date and time (no curly braces) if board has been rebooted.
-```
-$ date -s YYMMDDhhmmss
-```
-Example:
-```
-$ date -s 201609240706
-```
+  ```
+  $ date -s YYMMDDhhmmss
+  ```
+  Example:
+  ```
+  $ date -s 201609240706
+  ```
 4.  Run the monitor.sh script
-```
-$ /data/scripts/monitor.sh
-```
+  ```
+  $ /data/scripts/monitor.sh
+  ```
 5. In *Terminal Window #2*, launch monitorBeacon.sh to monitor beacon packets received by the
    gateway computer
-``` 
-~avionics/scripts/monitorBeacon.sh
-```
+  ``` 
+  ~avionics/scripts/monitorBeacon.sh
+  ```
 
 If needed, the serial console may be used in step 2 above:
 ```
