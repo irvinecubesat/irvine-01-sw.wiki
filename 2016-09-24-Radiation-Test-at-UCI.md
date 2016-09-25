@@ -130,3 +130,11 @@ listening on eth1, link-type EN10MB (Ethernet), capture size 65535 bytes
 	0x0020:  494e 452d 3031 0000 0000 0000 0000       INE-01........
 ```
 
+# Result
+Test PASSED!
+
+The Intrepid and UHF card were connected to both umbilicals to the interface board, which used both USB and DC adapter, plus an Ethernet cable to connect to a PC, but no RS232 cable was connected.
+
+Gamma-ray exposure commenced at approximately 10:15 am and lasted 30 minutes, at a dose of 2 kilogrey of 662 keV photons.  No latch-up was encountered.  About 6 minutes after that exposure ended, the watchdog timer reset the system, as planned.
+
+No Z-Card was attached for this test.  No battery cables were available (or attached) either, so all power came from the DC adapter and USB cable.
