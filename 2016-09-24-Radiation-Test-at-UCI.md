@@ -71,7 +71,7 @@ Beacon monitoring logs are located in ~avionics/logs/beaconMonitor.log on CubeSa
 # Test Scripts
 The following test scripts are used for monitoring the system during the test.
 ## monitor.sh
-monitor.sh is executed on the Intrepid board and prints out information about the board every 30 seconds by default.  If a different monitoring interval is desired, you can set the interval in seconds using the first argument to the script.  Logging is written to the /data/monitor directory with a timestamp in the file name.
+[monitor.sh](https://github.com/irvinecubesat/irvine-01-sw/blob/00.00.04/scripts/monitor.sh) is executed on the Intrepid board and prints out information about the board every 30 seconds by default.  If a different monitoring interval is desired, you can set the interval in seconds using the first argument to the script.  Logging is written to the /data/monitor directory with a timestamp in the file name.
 
 Example output from monitor.sh:
 ```
@@ -117,7 +117,7 @@ Critical Process Events:
 ####
 ```
 ## beaconMonitor.sh
-  beaconMonitor.sh runs on the CubeSat Gateway PC and listens for the message produced by the irvine-01 [beacon process](https://github.com/irvinecubesat/irvine-01-sw/tree/master/beacon) running on the Intrepid board.  beacon sends out the message "IRVINE-01" every 17 seconds.
+  [beaconMonitor.sh](https://github.com/irvinecubesat/irvine-01-sw/blob/00.00.04/scripts/beaconMonitor.sh) runs on the CubeSat Gateway PC and listens for the message produced by the irvine-01 [beacon process](https://github.com/irvinecubesat/irvine-01-sw/blob/00.00.04/beacon/beacon.c) running on the Intrepid board.  beacon sends out the message "IRVINE-01" every 17 seconds.
 
   Sample Output:
   ```
