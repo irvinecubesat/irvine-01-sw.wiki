@@ -7,14 +7,14 @@ After the exposure, the radiation source is deactivated, and the cell is opened 
 # Hardware Configuration
 * Tyvak Intrepid Board
 * UHF Board
-* Umbilical Board with Power, ethernet, usb
+* Interface Board with Power, ethernet, usb
 * R118 resistor shorted for 68 min Watchdog Timer duration
 * Dell Pentium 4 Tower PC
 ## Cable connections
-* Connect ethernet cable from PC (lower, ethernet interface card) to Umbilical Board 
+* Connect ethernet cable from PC (lower, ethernet interface card) to Interface Board 
 * ~~Connect ethernet cable from PC (upper, built-in ethernet port) to internet for remote monitoring.~~
 * ~~Connect serial cable from BC to Umbilical Board~~
-* Connect power adapter to Umbilical Board
+* Connect power adapter to Interface Board
 * Connect Umbilical cables to Intrepid Board
 
 No internet connection was available at the UCI testing site and serial connection was deemed unnecessary during the test as the ethernet connection was sufficient.
