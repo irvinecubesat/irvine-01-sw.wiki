@@ -27,6 +27,7 @@
       - Group-based development
       - Documentation
       - Issue tracking (may move to Jira when it gets set up)
+      - [irvinecubesat Github project](https://github.com/irvinecubesat)
     - Possible future services
       - Jira
         - Task/issue tracking
