@@ -14,7 +14,7 @@
   * Prime
   * Propulsion
 * Tasks Review
-  - [Overview](http://htmlpreview.github.io/?https://github.com/irvinecubesat/irvine-01-sw/blob/master/doc/output/SystemStates.html)
+  - [System States Overview](http://htmlpreview.github.io/?https://github.com/irvinecubesat/irvine-01-sw/blob/master/doc/output/SystemStates.html)
   - [Architecture](http://htmlpreview.github.io/?https://github.com/irvinecubesat/irvine-01-sw/blob/master/doc/output/SystemArchitecture.html)
   - [Task List](https://github.com/irvinecubesat/irvine-01-sw/blob/master/doc/irvine-01_tasks.org)
 * Development Topic - 
