@@ -1,4 +1,4 @@
-# Star Tracker Procedure
+# Star Tracker Usage
 
 1. Capture pictures.  Initially, maximum side dimension of 512.  students can experiment with different resolutions to see how it affects the processing time and results.
 
