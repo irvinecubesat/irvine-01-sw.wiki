@@ -10,7 +10,7 @@
 
     >scp *.jpg irvine-01:/data/capture
 
-4. run /data/solve-field on the images.  On irvine-01:
+4. run /data/solve-field.sh on the images.  On irvine-01:
 
     >cd /data/capture; /data/solve-field.sh *.img
 
