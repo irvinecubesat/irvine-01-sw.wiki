@@ -1,6 +1,10 @@
 # Star Tracker Usage
 
-1. Capture pictures.  Initially, maximum side dimension of 512.  students can experiment with different resolutions to see how it affects the processing time and results.
+1. Capture pictures.  
+
+2. Downsample the image to maximum 512x512 using the image magick covert tool.  Experiment with different resolutions to see how it affects the processing time and results.
+
+   >convert --resample 512x512 image.jpg
 
 2. Create a directory for the pictures on irvine-01.  On Irvine-01:
 
@@ -12,7 +16,7 @@
 
 4. run /data/solve-field.sh on the images.  On irvine-01:
 
-    >cd /data/capture; /data/solve-field.sh *.img
+    >cd /data/capture; /data/solve-field.sh *.jpg
 
 # Example execution
 
