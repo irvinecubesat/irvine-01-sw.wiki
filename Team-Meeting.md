@@ -6,7 +6,7 @@
   * Comms
     - satcomm configuration settled(?).  Need to check in to irvine-01-cfg project.
   * Power
-    - Working on DSA deployment script
+    - DSA deployment script
   * Prime
     - uvccapture testing
     - star tracker testing
