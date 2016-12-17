@@ -67,7 +67,9 @@
       into the dev branch when the code is ready.
 
   * Exercise
-    Create test branch and create the initial launchDeployment.sh script
+    Create test branch, `initDeployment` and collaboratively 
+    create the initial launchDeployment.sh script      
+
       
 * Reference Links
   - [System States Overview](http://htmlpreview.github.io/?https://github.com/irvinecubesat/irvine-01-sw/blob/master/doc/output/SystemStates.html)
