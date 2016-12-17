@@ -1,52 +1,63 @@
 # Team Meeting Agenda
-* Meeting Time
-* Meeting Format
-  - Team Status (5 min per team)
-    - Tasks accomplished
-    - Problems Encountered
-    - Needs/dependencies for coming week
-  - Tasks Review (15 min)
-  - Development Topic (15 min)
-* Team Status
+* Team Status/Tasks
   * Avionics
+    - Z Card installed, camera demonstrated working
+    - Lens installed (?)
   * Comms
+    - satcomm configuration settled(?).  Need to check in to irvine-01-cfg project.
   * Power
+    - Working on DSA deployment script
   * Prime
+    - uvccapture testing
+    - star tracker testing
   * Propulsion
-* Tasks Review
+    - EDU/SPI interface testing
+* Reference Links
   - [System States Overview](http://htmlpreview.github.io/?https://github.com/irvinecubesat/irvine-01-sw/blob/master/doc/output/SystemStates.html)
   - [Architecture](http://htmlpreview.github.io/?https://github.com/irvinecubesat/irvine-01-sw/blob/master/doc/output/SystemArchitecture.html)
   - [Task List](https://github.com/irvinecubesat/irvine-01-sw/blob/master/doc/irvine-01_tasks.org)
-* Development Topic - 
-  * Development Infrastructure
-    - CubeSatNet
-      - CubeSatGateway
-      - OpenVPN Server (irvinecubesat)
-      - irvine-01
-    - Git
-      - Group-based development
-      - Documentation
-      - Issue tracking (may move to Jira when it gets set up)
-      - [irvinecubesat Github project](https://github.com/irvinecubesat)
-    - Possible future services
-      - Jira
-        - Task/issue tracking
-        - Confluence
-          - Documentation (fancy wiki).
-  * Participant Roles
-    - Documentation
-    - CubeSat embedded development
-    - Ground Station software development
-    - IT Administration (Git, Jira/Confluence, OpenVPN, networking, etc)  
-  * Git
-    - clone
-    - push
-    - pull
-    - merge
-    - branches
-  * Software Development
-    - bash scripting
-    - make/cmake
-    - editors/IDE's
-      - vi/gvim
-      - emacs
+* Development Topic - git development
+  * Basic work flow
+    1. (first time only) git clone [URL to git project]
+    2. Make your code changes (e.g. myfile.txt)
+    3. Mark the files you want to commit.  This stages the files for commit.
+       > git add myfile.txt
+    4. Commit your files.  This commits your changes to your local repository
+       > git commit -m "your commit message" myfile.txt
+    5 Make your file available to other people by pushing it to github:
+       > git push
+    6. If other people have made changes, you will get an error from the
+       push command.  You will need to pull the changes from github:
+       > git pull
+    7. If someone modified the same file, git will try to automatically
+       merge it.  If someone modified the same line, you will need to merge it
+       > git mergetool
+    8. After the merge, push your changes to github:
+       > git push
+       
+  * Branch development
+    * Why use branches?
+      - Branches allow developers to commit/checkpoint their code without
+        affecting the main stable branch (the master branch) until the code
+        is stable enough to be integrated into the main build.
+      - Branches allow code reviews to occur before the code makes it into the
+        master branch.
+    * Branch commands
+      - Create a new branch and switch to it:
+        > git checkout -b _branch name_
+      - Switch to a branch
+        > git checkout _branch name_
+    * Standard branches
+      | Branch Name | Purpose |
+      |---
+      | master      | Main stable code |
+      | dev         | Development code |
+
+    * User branches
+      User branches should be made off of the dev branch and merged
+      into the dev branch when the code is ready.
+
+    * Exercise
+      Create test branch and create the initial launchDeployment.sh script
+      
+    
