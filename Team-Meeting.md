@@ -17,35 +17,45 @@
     1. (first time only) git clone [URL to git project]
     2. Make your code changes (e.g. myfile.txt)
     3. Mark the files you want to commit.  This stages the files for commit.
+       
        > git add myfile.txt
+
     4. Commit your files.  This commits your changes to your local repository
+
        > git commit -m "your commit message" myfile.txt
-    5 Make your file available to other people by pushing it to github:
+
+    5. Make your file available to other people by pushing it to github:
+
        > git push
     6. If other people have made changes, you will get an error from the
        push command.  You will need to pull the changes from github:
+
        > git pull
     7. If someone modified the same file, git will try to automatically
        merge it.  If someone modified the same line, you will need to merge it
+
        > git mergetool
     8. After the merge, push your changes to github:
-       > git push
-       
+
+       > git push       
   * Branch development
     * Why use branches?
-      - Branches allow developers to commit/checkpoint their code without
+     - Branches allow developers to commit/checkpoint their code without
         affecting the main stable branch (the master branch) until the code
         is stable enough to be integrated into the main build.
       - Branches allow code reviews to occur before the code makes it into the
         master branch.
     * Branch commands
       - Create a new branch and switch to it:
+
         > git checkout -b _branch name_
       - Switch to a branch
+
         > git checkout _branch name_
     * Standard branches
+
       | Branch Name | Purpose |
-      |---
+      |--- | --- |
       | master      | Main stable code |
       | dev         | Development code |
 
