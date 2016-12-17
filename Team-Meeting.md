@@ -62,9 +62,12 @@
       Developers should only commit to the dev branch and user/temporary branches.
       Software lead will review the code and merge the code into the 
       master branch when it is ready.      
-    * User branches
-      User branches should be made off of the dev branch and merged
-      into the dev branch when the code is ready.
+    * Other branches
+      Other branches may be created (usually temporarily) to work on a feature
+      or bug fix.  These branches should be made off of the dev branch and merged
+      into the dev branch when the code is ready.  These branches may be pushed to github
+      if multiple users are collaborating on a given feature
+      
 
   * Exercise
     Create test branch, `initDeployment` and collaboratively 
