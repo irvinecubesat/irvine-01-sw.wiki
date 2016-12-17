@@ -59,12 +59,15 @@
       | master      | Main stable code |
       | dev         | Development code |
 
+      Developers should only commit to the dev branch and user/temporary branches.
+      Software lead will review the code and merge the code into the 
+      master branch when it is ready.      
     * User branches
       User branches should be made off of the dev branch and merged
       into the dev branch when the code is ready.
 
-    * Exercise
-      Create test branch and create the initial launchDeployment.sh script
+  * Exercise
+    Create test branch and create the initial launchDeployment.sh script
       
 * Reference Links
   - [System States Overview](http://htmlpreview.github.io/?https://github.com/irvinecubesat/irvine-01-sw/blob/master/doc/output/SystemStates.html)
