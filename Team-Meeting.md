@@ -12,10 +12,6 @@
     - star tracker testing
   * Propulsion
     - EDU/SPI interface testing
-* Reference Links
-  - [System States Overview](http://htmlpreview.github.io/?https://github.com/irvinecubesat/irvine-01-sw/blob/master/doc/output/SystemStates.html)
-  - [Architecture](http://htmlpreview.github.io/?https://github.com/irvinecubesat/irvine-01-sw/blob/master/doc/output/SystemArchitecture.html)
-  - [Task List](https://github.com/irvinecubesat/irvine-01-sw/blob/master/doc/irvine-01_tasks.org)
 * Development Topic - git development
   * Basic work flow
     1. (first time only) git clone [URL to git project]
@@ -60,4 +56,8 @@
     * Exercise
       Create test branch and create the initial launchDeployment.sh script
       
+* Reference Links
+  - [System States Overview](http://htmlpreview.github.io/?https://github.com/irvinecubesat/irvine-01-sw/blob/master/doc/output/SystemStates.html)
+  - [Architecture](http://htmlpreview.github.io/?https://github.com/irvinecubesat/irvine-01-sw/blob/master/doc/output/SystemArchitecture.html)
+  - [Task List](https://github.com/irvinecubesat/irvine-01-sw/blob/master/doc/irvine-01_tasks.org)
     
