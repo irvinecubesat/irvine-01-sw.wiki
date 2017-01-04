@@ -14,9 +14,9 @@
 
     >scp *.jpg irvine-01:/data/capture
 
-4. run /data/solve-field.sh on the images.  On irvine-01:
+4. run solve-field.sh on the images.  solve-field.sh is located in /usr/local/bin and should be in your PATH.  On irvine-01:
 
-    >cd /data/capture; /data/solve-field.sh *.jpg
+    >cd /data/capture; solve-field.sh *.jpg
 
 # Example execution
 
@@ -24,7 +24,7 @@ Example execution for all *.jpg files in a directory:
 
 >
 
->\# /data/solve-field.sh --overwrite *.jpg
+>\# solve-field.sh --overwrite *.jpg
 
 >Reading input file 1 of 3: "IMG_7946_sm.jpg"...
 
